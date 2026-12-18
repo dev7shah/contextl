@@ -1,6 +1,6 @@
 # ContextL Engine: Technical Documentation
 
-This document explains the inner workings of ContextL, a high-performance repository intelligence engine designed to feed precise context to AI coding agents.
+This document explains the inner workings of ContextL, a high-performance repository intelligence engine designed to feed precise context to AI coding agents
 
 ## Architecture Overview
 
